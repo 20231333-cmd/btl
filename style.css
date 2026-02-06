@@ -1,0 +1,152 @@
+/* Import Font sang trọng */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap');
+
+:root {
+    --primary-color: #bfa472; /* Màu vàng gold */
+    --text-color: #333;
+    --bg-light: #f8f9fa;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--text-color);
+}
+
+h1, h2, h3, h4, .navbar-brand {
+    font-family: 'Playfair Display', serif; /* Font chữ tiêu đề kiểu tạp chí */
+}
+
+/* Header & Menu */
+.navbar {
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    padding: 15px 0;
+}
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 1.5rem;
+}
+.nav-link {
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    color: #333 !important;
+    margin: 0 10px;
+}
+.nav-link:hover {
+    color: var(--primary-color) !important;
+}
+
+/* Banner */
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+
+/* Product Card - Thiết kế lại */
+.product-card {
+    border: none;
+    transition: all 0.3s ease;
+    margin-bottom: 30px;
+    position: relative;
+    overflow: hidden;
+}
+.product-card:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transform: translateY(-5px);
+}
+.product-img-container {
+    position: relative;
+    overflow: hidden;
+    height: 300px; /* Cố định chiều cao ảnh */
+    background: #f9f9f9;
+}
+.product-img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* Ảnh không bị méo */
+    transition: transform 0.5s ease;
+}
+.product-card:hover .product-img-container img {
+    transform: scale(1.05); /* Zoom nhẹ khi hover */
+}
+.badge-sale {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #d9534f;
+    color: white;
+    padding: 5px 10px;
+    font-size: 0.75rem;
+    z-index: 2;
+}
+
+/* Thông tin sản phẩm */
+.card-body {
+    text-align: center;
+    padding: 15px;
+}
+.product-title {
+    font-size: 1rem;
+    margin-bottom: 5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.product-title a {
+    text-decoration: none;
+    color: #333;
+    font-family: 'Playfair Display', serif;
+}
+.price-current {
+    color: #d0011b; /* Màu đỏ giá tiền */
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+.price-old {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 0.9rem;
+    margin-left: 8px;
+}
+
+/* Buttons */
+.btn-custom {
+    background-color: #333;
+    color: #fff;
+    border-radius: 0; /* Vuông vức sang trọng */
+    padding: 10px 30px;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+.btn-custom:hover {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+/* Tiêu đề section */
+.section-title {
+    text-align: center;
+    margin: 50px 0 30px;
+    position: relative;
+}
+.section-title h3 {
+    display: inline-block;
+    background: #fff;
+    padding: 0 20px;
+    position: relative;
+    z-index: 1;
+}
+.section-title::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    border-top: 1px solid #ddd;
+    z-index: 0;
+}
